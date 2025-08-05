@@ -1,0 +1,1 @@
+The project for the tutorial article on developing services for Windows OS (https://habr.com/ru/articles/857312)
